@@ -197,3 +197,27 @@ footer {
     border-top: 1px solid rgba(255,255,255,0.1);
     padding: 20px 0;
 }
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#taskList li {
+    background: rgba(255, 255, 255, 0.1);
+    margin: 10px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.delete-btn {
+    background: #ff4444 !important;
+    padding: 5px 10px !important;
+}

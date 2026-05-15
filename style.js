@@ -44,3 +44,30 @@ valBtn.addEventListener("click", () => {
         // Chota sa shake effect ya animation add kar sakte hain
     }
 });
+const todoInput = document.getElementById("todoInput");
+const addBtn = document.getElementById("addBtn");
+const taskList = document.getElementById("taskList");
+
+addBtn.addEventListener("click", () => {
+    const taskText = todoInput.value;
+    if (taskText === "") return; // Khali input handle karna
+
+    const li = document.createElement("li");
+    li.innerHTML = `
+        <span>${taskText}</span>
+        <button class="delete-btn">X</button>
+    `;
+
+    // Mark as Done (Toggle)
+    li.querySelector("span").addEventListener("click", function() {
+        this.classList.toggle("completed");
+    });
+
+    // Delete Task
+    li.querySelector(".delete-btn").addEventListener("click", function() {
+        li.remove();
+    });
+
+    taskList.appendChild(li);
+    todoInput.value = ""; // Input clear karo
+});
