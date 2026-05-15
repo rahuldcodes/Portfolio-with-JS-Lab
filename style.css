@@ -64,3 +64,136 @@ nav a {
     text-decoration: none;
     font-weighted: bold;
 }
+#js-practice {
+    padding: 40px;
+    background-color: #f4f4f4;
+    border-top: 3px solid #333;
+    text-align: center;
+}
+
+.task-box {
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#counter-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+.dark-theme-active {
+    background-color: #1a1a1a !important;
+    color: white !important;
+}
+#counter-text {
+    color: #ffcc00 !important; /* Bright Yellow color */
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    display: block; /* Isse wo button ke upar apni jagah bana lega */
+}
+#js-practice {
+    padding: 80px 20px;
+    background: #121212; /* Dark Premium Background */
+    color: white;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.task-box {
+    margin: 30px auto;
+    padding: 40px;
+    /* Glassmorphism Effect */
+    background: rgba(255, 255, 255, 0.05); 
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    
+    width: 90%;
+    max-width: 400px;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.task-box:hover {
+    transform: translateY(-10px); /* Hover karne par upar uthega */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* Modern Input Styling */
+#userInput {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #ffcc00;
+    padding: 12px;
+    color: white;
+    border-radius: 10px;
+    width: 80%;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+/* Modern Button Styling (Gradient) */
+button {
+    background: linear-gradient(135deg, #007bff, #00d4ff);
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+/* --- OVERRULE: Merging Sections & Modern UI --- */
+
+/* 1. Gap khatam karne ke liye */
+#js-practice {
+    margin-top: -10px; /* Upar wale section se chipak jayega */
+    background: #1b2735 !important; /* Wahi dark blue jo upar hai */
+    padding: 60px 20px !important;
+}
+
+/* 2. Cards ko "Glass" look dene ke liye */
+.task-box {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 212, 255, 0.3) !important; /* Blue glow border */
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2) !important;
+}
+
+/* 3. Text ko chamkane ke liye */
+#counter-text, #error-msg {
+    color: #ffcc00 !important; /* Gold color matching your headers */
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 20px;
+}
+
+/* 4. Footer ko clean karne ke liye */
+footer {
+    background: #1b2735 !important;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 20px 0;
+}
